@@ -1,0 +1,6 @@
+{
+  "name": "Little Dreams, Brighter Futures",
+  "description": "Campaign landing page for InAmigos Foundation's Project BachpanShala supporting children's education through learning resources, mentorship, and volunteering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
